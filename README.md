@@ -1,4 +1,4 @@
-﻿# Book-page enhancement and OCR
+# Book-page enhancement and OCR
 
 The project uses OpenCV, NumPy and SciPy to enhance photographed pages, Tesseract to extract text, and Gradio to compare the original and processed page.
 

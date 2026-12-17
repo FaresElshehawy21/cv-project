@@ -1,0 +1,12 @@
+opencv-python>=4.8
+numpy
+scipy
+pytesseract
+rapidfuzz
+gradio>=4.0,<7
+pandas
+matplotlib
+tqdm
+Pillow>=10.1
+nbformat
+jupyter

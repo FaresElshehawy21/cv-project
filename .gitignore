@@ -1,0 +1,21 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Scratch folders and reruns
+/.report-*/
+/_archive/
+/rerun/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
